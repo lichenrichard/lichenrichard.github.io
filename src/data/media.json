@@ -1,5 +1,16 @@
 [
   {
+    "id": "culturecraft-intro",
+    "title": "Introducing CultureCraft",
+    "type": "video",
+    "provider": "YouTube",
+    "url": "https://youtu.be/AWHVur-kBKA",
+    "videoId": "AWHVur-kBKA",
+    "projectId": "culturecraft",
+    "image": "/images/culturecraft-roleplaying.webp",
+    "description": "An introduction to how students practise intercultural communication through role-play with CultureCraft’s conversational AI agents."
+  },
+  {
     "id": "esaias-demo",
     "title": "Inside ESAIAS",
     "type": "video",
