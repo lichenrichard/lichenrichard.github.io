@@ -39,6 +39,25 @@
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3817039"
   },
   {
+    "id": "doi-10-1080-17483107-2026-2717982",
+    "title": "Virtual walking system with mood evaluation for individuals with severe mobility impairment: development and feasibility study",
+    "authors": "Dai, Y., Lu, Y., Li, Y., Li, M., Jia, Y., Zhou, Z., Zhang, J. J., & Li, C.",
+    "year": 2026,
+    "type": "journal",
+    "status": "published",
+    "venue": "Disability and Rehabilitation: Assistive Technology",
+    "citation": "Dai, Y., Lu, Y., Li, Y., Li, M., Jia, Y., Zhou, Z., Zhang, J. J., & Li, C. (2026). Virtual walking system with mood evaluation for individuals with severe mobility impairment: Development and feasibility study. Disability and Rehabilitation: Assistive Technology, 1–16. https://doi.org/10.1080/17483107.2026.2717982",
+    "doi": "https://doi.org/10.1080/17483107.2026.2717982",
+    "tags": [
+      "vr-ar",
+      "wellbeing",
+      "accessibility"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "publicationNote": "Published online ahead of print on 18 August 2026 (PMID 42611742)."
+  },
+  {
     "id": "doi-10-2196-84083",
     "title": "Web-Based Gamified Auditory-Cognitive Dual-Task Training for Older Adults With Age-Related Hearing Loss: Pilot Randomized Controlled Trial",
     "authors": "Zhao, I. Y., Leung, A. Y. M., Li, C., Lloyd Parial, L., Ma, H., Montayre, J., Golub, J. S., Sweetow, R., Ng, J. H.-Y., & Chan, E. A.",
