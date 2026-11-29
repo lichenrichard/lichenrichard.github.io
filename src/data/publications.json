@@ -787,6 +787,23 @@
     "pdf": "https://ira.lib.polyu.edu.hk/bitstream/10397/106194/1/sustainability-15-14915.pdf"
   },
   {
+    "id": "doi-10-1145-3847401-3847440",
+    "title": "Teleport Visualisations for Observer Reacquisition under Scenario-Level Interference: An Information-Centred Comparison",
+    "authors": "Dai, Y., Wu, Q., Chen, G., Jia, Y., Wang, Y., Li, C., Lukosch, S., & Li, Q.",
+    "year": 2026,
+    "type": "conference",
+    "status": "published",
+    "venue": "Proceedings of the 38th Australasian Conference on Human-Computer Interaction (OzCHI '26)",
+    "citation": "Dai, Y., Wu, Q., Chen, G., Jia, Y., Wang, Y., Li, C., Lukosch, S., & Li, Q. (2026). Teleport visualisations for observer reacquisition under scenario-level interference: An information-centred comparison. In Proceedings of the 38th Australasian Conference on Human-Computer Interaction (pp. 95–119). Association for Computing Machinery. https://doi.org/10.1145/3847401.3847440",
+    "doi": "https://doi.org/10.1145/3847401.3847440",
+    "tags": [
+      "vr-ar",
+      "social"
+    ],
+    "projectIds": [],
+    "featured": false
+  },
+  {
     "id": "doi-10-1145-3770855-3818245",
     "title": "The International Workshop on AI for Cognitive and Mental Health Support",
     "authors": "Wang, X., Li, H., Li, C., Wang, W., & Qing, L.",
