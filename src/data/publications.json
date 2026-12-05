@@ -1,4 +1,22 @@
 [
+    {
+    "id": "doi-10-1007-978-981-92-8548-8",
+    "title": "Technology in Education. Reshaping Education with Intelligent Technologies. 9th International Conference on Technology in Education, ICTE 2026, Yangzhou, China, December 2–4, 2026, Proceedings",
+    "authors": "Li, C., Li, W., Qu, B., Xu, G., & Kwok, L.F. (Eds.)",
+    "year": 2027,
+    "type": "book",
+    "status": "published",
+    "venue": "Communications in Computer and Information Science, Vol. 3284, Springer Singapore",
+    "citation": "Li, C., Li, W., Qu, B., Xu, G., & Kwok, L.F. (Eds.). (2027). Technology in education. Reshaping education with intelligent technologies: 9th International Conference on Technology in Education, ICTE 2026, Yangzhou, China, December 2–4, 2026, proceedings (Communications in Computer and Information Science, Vol. 3284). Springer Singapore. https://doi.org/10.1007/978-981-92-8548-8",
+    "doi": "https://doi.org/10.1007/978-981-92-8548-8",
+    "tags": [
+      "human-ai",
+      "education"
+    ],
+    "projectIds": [],
+    "featured": false,
+    "publicationNote": "Springer published the eBook on 2 December 2026 and the softcover on 3 December 2026."
+  },
   {
     "id": "doi-10-1007-978-3-032-29770-9-45",
     "title": "Bridging AI Prompting and Design Thinking: Behavioral Patterns and Pedagogical Insights from a Design Workshop",
