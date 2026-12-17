@@ -47,7 +47,7 @@ Media cards are embedded in their related project pages and use existing local p
 
 Verify video playback in a normal browser on the deployed HTTPS domain. Embedded preview browsers may report YouTube error 153 when referrer or client identification is restricted. Direct YouTube links remain available throughout.
 
-The contact address is `richard.chen-li@polyu.edu.hk` and can be updated in `src/data/site.ts`. Google Analytics loads after the page is ready and runs only on `chenli.me`, never on local previews.
+The contact address is `richard-chen.li@polyu.edu.hk` and can be updated in `src/data/site.ts`. Google Analytics loads after the page is ready and runs only on `chenli.me`, never on local previews.
 
 The copyright year uses Hong Kong time. A small script in `src/scripts/copyright-year.js` checks [TimeAPI.io](https://timeapi.io/) after page load, with a three-second timeout and no cookies or referrer. It falls back to the visitor's clock if the service is unavailable. With JavaScript disabled, the year recorded at build time remains visible.
 
